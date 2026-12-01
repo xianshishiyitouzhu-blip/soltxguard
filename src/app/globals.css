@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #060911;
+  color: #e2e8f0;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Override Wallet Adapter button to match security console theme */
+.wallet-adapter-button-trigger {
+  background-color: #0f172a !important;
+  border: 1px solid #334155 !important;
+  border-radius: 0.5rem !important;
+  height: 38px !important;
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  padding: 0 14px !important;
+}
+
+.wallet-adapter-button-trigger:hover {
+  background-color: #1e293b !important;
+  border-color: #38bdf8 !important;
+}

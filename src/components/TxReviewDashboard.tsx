@@ -84,6 +84,9 @@ function shorten(val: string | null | undefined, head = 6, tail = 6) {
   return `${val.slice(0, head)}...${val.slice(-tail)}`;
 }
 
+const VERIFIED_DEVNET_PROOF_SIG =
+  "4NUoMNYTZ9BsixBrsCXtteWJ3VWMxXPabPun15WLoLxE57nnka9JS8uTAbtrYc3cwfwFTsan5ZKySD6KAb3ZV2Kr";
+
 export function TxReviewDashboard({ presets }: TxReviewDashboardProps) {
   const [activeTab, setActiveTab] = useState<InputTab>("base64");
   const [cluster, setCluster] = useState<SolanaCluster>("devnet");
@@ -323,10 +326,28 @@ export function TxReviewDashboard({ presets }: TxReviewDashboardProps) {
                   </div>
 
                   {activeTab === "signature" ? (
-                    <div>
-                      <label className="mb-1.5 block text-xs font-medium text-slate-300">
-                        Transaction Signature (Base58)
-                      </label>
+                    <div className="space-y-2">
+                      <div className="flex items-center justify-between gap-2">
+                        <label className="block text-xs font-medium text-slate-300">
+                          Transaction Signature (Base58)
+                        </label>
+                        <button
+                          type="button"
+                          onClick={async () => {
+                            setCluster("devnet");
+                            setSignatureInput(VERIFIED_DEVNET_PROOF_SIG);
+                            await runReview({
+                              cluster: "devnet",
+                              signature: VERIFIED_DEVNET_PROOF_SIG,
+                              includeAiSummary: true,
+                            });
+                          }}
+                          disabled={isReviewing}
+                          className="text-[11px] font-medium text-cyan-400 underline decoration-cyan-500/40 underline-offset-2 hover:text-cyan-300 disabled:opacity-50"
+                        >
+                          Load Verified Devnet Proof TX
+                        </button>
+                      </div>
                       <input
                         type="text"
                         value={signatureInput}

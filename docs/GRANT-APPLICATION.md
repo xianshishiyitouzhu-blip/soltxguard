@@ -60,8 +60,8 @@ I use agentic coding workflows (high-reasoning coding models + automated test ge
 
 ## Tranche Verification Deliverables
 
-- **Live Public MVP URL**: Deployed on Vercel with working Solana Devnet/Mainnet inspection and live Devnet Wallet Adapter test flow.
-- **Public Open-Source Repository**: `https://github.com/xianshishiyitouzhu-blip/soltxguard` with clean README, architecture docs, automated tests, and OpenAPI schema.
+- **Live Public MVP URL**: [`https://soltxguard.vercel.app`](https://soltxguard.vercel.app) (deployed on Vercel with working Solana Devnet/Mainnet inspection, live RPC simulation, and Devnet Wallet Adapter test flow; OpenAPI spec at `https://soltxguard.vercel.app/api/v1/openapi.json`).
+- **Public Open-Source Repository**: [`https://github.com/xianshishiyitouzhu-blip/soltxguard`](https://github.com/xianshishiyitouzhu-blip/soltxguard) with clean README, architecture docs, automated tests, and OpenAPI schema.
 - **Verifiable Devnet Proof**: Live Solana Devnet Explorer transaction signature generated from the SolTxGuard pre-flight flow + short walkthrough video.
 
 ---

@@ -62,7 +62,7 @@ I use agentic coding workflows (high-reasoning coding models + automated test ge
 
 - **Live Public MVP URL**: [`https://soltxguard.vercel.app`](https://soltxguard.vercel.app) (deployed on Vercel with working Solana Devnet/Mainnet inspection, live RPC simulation, and Devnet Wallet Adapter test flow; OpenAPI spec at `https://soltxguard.vercel.app/api/v1/openapi.json`).
 - **Public Open-Source Repository**: [`https://github.com/xianshishiyitouzhu-blip/soltxguard`](https://github.com/xianshishiyitouzhu-blip/soltxguard) with clean README, architecture docs, automated tests, and OpenAPI schema.
-- **Verifiable Devnet Proof**: Live Solana Devnet Explorer transaction signature generated from the SolTxGuard pre-flight flow + short walkthrough video.
+- **Verifiable Devnet Proof**: Live Solana Devnet transaction pre-flight checked (`ALLOW`, score `0/100`, `40,879 CU`) and confirmed on-chain with Memo `SolTxGuard Pre-Flight Verified on Devnet | https://soltxguard.vercel.app`: [`4NUoMNYTZ9...b3ZV2Kr` on Solana Explorer (Devnet)](https://explorer.solana.com/tx/4NUoMNYTZ9BsixBrsCXtteWJ3VWMxXPabPun15WLoLxE57nnka9JS8uTAbtrYc3cwfwFTsan5ZKySD6KAb3ZV2Kr?cluster=devnet).
 
 ---
 

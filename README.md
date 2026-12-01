@@ -2,7 +2,7 @@
 
 **Deterministic & AI-Assisted Solana Transaction & Multisig Pre-Flight Security Reviewer**
 
-🌐 **Live Demo**: https://soltxguard.vercel.app · 🔌 **OpenAPI Spec**: https://soltxguard.vercel.app/api/v1/openapi.json
+🌐 **Live Demo**: https://soltxguard.vercel.app · 🔌 **OpenAPI Spec**: https://soltxguard.vercel.app/api/v1/openapi.json · ✅ **Verified Devnet Proof TX**: [`4NUoMNYTZ9...b3ZV2Kr`](https://explorer.solana.com/tx/4NUoMNYTZ9BsixBrsCXtteWJ3VWMxXPabPun15WLoLxE57nnka9JS8uTAbtrYc3cwfwFTsan5ZKySD6KAb3ZV2Kr?cluster=devnet)
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue.svg)](https://www.typescriptlang.org/)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black.svg)](https://nextjs.org/)
